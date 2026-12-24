@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 body{
-    background-color: #f5f5f5;
+    background-color: lightgrey;
     font-family: Georgia, serif;
 }
 .page{
@@ -174,4 +174,71 @@ h1{
 }
 .r2{
     color: white;
+}
+.box{
+  max-width: 900px;
+  margin:  auto;
+  background: white;
+  padding: 60px 40px;
+}
+.zag{
+  text-align: center;
+  color: #1d3557;
+  font-weight: normal;
+  font-size: 36px;
+  margin: 0;
+}
+.line{
+  width: 40px;
+  height: 2px;
+  background: #f4b400;
+  margin: 14px auto 50px;
+}
+.spisok{
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+}
+.kniga{
+  display: flex;
+  gap: 23px;
+  width: 460px;
+}
+.foto{
+  width: 220px;
+  height: 300px;
+}
+.kniga h2{
+  margin: 0 0 8px;
+  color: #1d3557;
+  font-size: 24px;
+}
+.cena{
+  margin: 0 0 14px;
+  color: #f4b400;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+.opis{
+  margin: 0 0 16px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+.vid{
+  margin: 0 0 22px;
+  color: #1d3557;
+  font-size: 16px;
+}
+.tochka{
+  width: 12px;
+  height: 12px;
+  margin-right: 3px;
+}
+.knopka{
+  display: inline-block;
+  padding: 12px 32px;
+  border: 2px solid #f4b400;
+  color: #1d3557;
+  text-decoration: none;
+  font-size: 15px;
 }
