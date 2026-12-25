@@ -784,3 +784,56 @@ h1{
     font-size: 10px;
     color: #263d5d;
 }
+.sb{
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffca43;
+    padding: 60px 50px 75px;
+    text-align: center;
+    box-shadow: 0 2px 12px #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+.sb h2{
+    font-size: 25px;
+    font-weight: normal;
+    color: #203b60;
+    margin: 0;
+}
+.ln{
+    width: 30px;
+    height: 2px;
+    background: #203b60;
+    margin: 15px auto;
+}
+.sb p{
+    font-family: Arial;
+    font-size: 12px;
+    line-height: 19px;
+    color: #263d5d;
+    margin-bottom: 32px;
+}
+.fm{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.fm input{
+    width: 60%;
+    height: 46px;
+    border: none;
+    padding: 0 25px;
+    box-sizing: border-box;
+}
+.fm input::placeholder{
+    color: #b5bdc9;
+    font-size: 12px;
+}
+.fm button{
+    width: 28%;
+    height: 46px;
+    background: #1e3c68;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
