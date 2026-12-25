@@ -617,3 +617,106 @@ h1{
 .box .ask a{
   color: #1b3764;
 }
+.mn{
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 1px 0px;
+}
+.cnt{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 60px 45px;
+}
+.lf{
+    width: 225px;
+}
+.lf h2{
+    font-size: 23px;
+    font-weight: normal;
+    color: #1e385e;
+    margin-bottom: 12px;
+}
+.ln{
+    width: 25px;
+    height: 2px;
+    background: #edc94b;
+    margin-bottom: 18px;
+}
+.lf p{
+    font-family: Arial;
+    font-size: 11px;
+    line-height: 18px;
+    color: #999;
+}
+.rat{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.rat span{
+    font-size: 11px;
+    margin-left: 5px;
+    color: #333;
+}
+.lf small{
+    display: block;
+    font-family: Arial;
+    font-size: 10px;
+    margin-top: 7px;
+    color: #263c5b;
+}
+.cn{
+    width: 240px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.rt{
+    width: 240px;
+}
+.cd{
+    background: #1e3c68;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    height: 140px;
+}
+.pr{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.ph{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.pr h4{
+    font-size: 12px;
+    font-weight: normal;
+    margin: 0 0 5px;
+}
+.st{
+    display: flex;
+    gap: 1px;
+}
+.sr{
+    width: 9px;
+    height: 9px;
+    object-fit: contain;
+}
+.cd h5{
+    font-size: 11px;
+    font-weight: normal;
+    margin: 10px 0 7px;
+}
+.cd p{
+    font-family: Arial;
+    font-size: 10px;
+    line-height: 16px;
+    color: #c6d0df;
+    margin: 0;
+}
