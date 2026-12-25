@@ -526,3 +526,94 @@ h1{
   height: 100%;
   z-index: 2;
 }
+.box h2 {
+  margin: 0;
+  text-align: center;
+  font-size: 30px;
+  font-weight: normal;
+}
+.box .line {
+  width: 46px;
+  height: 3px;
+  background: #ffca42;
+  margin: 14px auto 36px;
+}
+.box .cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.box .card {
+  flex: 0 0 calc(50% - 10px);
+  max-width: calc(50% - 10px);
+  box-sizing: border-box;
+  background: #f6f8fc;
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+}
+.box .card h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: normal;
+  color: #1d3557;
+}
+.box .desc {
+  margin: 0 0 18px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  color: gray;
+}
+.box .meta {
+  margin-top: auto;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: gray;
+}
+.box .meta > div {
+  display: flex;
+  align-items: center;
+  margin-top: 6px;
+}
+.box .meta b {
+  color: #1b3764;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  font-weight: normal;
+  margin: 0 5px 0 6px;
+}
+.box .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ffca42;
+  display: inline-block;
+}
+.box .bottom {
+  text-align: center;
+  margin-top: 35px;
+}
+.box .btn {
+  display: inline-block;
+  background: #ffca42;
+  color: #1b3764;
+  text-decoration: none;
+  padding: 14px 48px;
+  font-size: 15px;
+}
+.box .note {
+  margin: 18px 0 4px;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: gray;
+}
+.box .ask{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: gray;
+}
+.box .ask a{
+  color: #1b3764;
+}
