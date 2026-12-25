@@ -837,3 +837,56 @@ h1{
     border: none;
     cursor: pointer;
 }
+.ft{
+    max-width: 900px;
+    margin: 0 auto;
+    background: #1e3c68;
+    padding: 40px 30px 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+.fb{
+    width: 23%;
+}
+.fb h3{
+    font-size: 14px;
+    margin: 0 0 12px;
+}
+.fb h4{
+    font-size: 12px;
+    font-weight: normal;
+    margin: 0 0 12px;
+}
+.sc{
+    display: flex;
+    gap: 5px;
+}
+.sc img{
+    width: 25px;
+    height: 25px;
+    border: 1px solid lightsteelblue;
+}
+.fb p{
+    font-size: 10px;
+    color: lightblue;
+    margin-bottom: 15px;
+}
+.fb p a{
+    color: lightblue;
+    text-decoration: none;
+    font-size: 10px;
+}
+.fb p span{
+    margin-left: 12px;
+    line-height: 16px;
+}
+.cp{
+    width: 100%;
+    text-align: center;
+    font-size: 9px;
+    color: lightblue;
+    margin-top: 35px;
+}
